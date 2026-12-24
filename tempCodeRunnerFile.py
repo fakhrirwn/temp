@@ -1,0 +1,1 @@
+python log_serial.py COM5 data/sensor_test.csv 20
